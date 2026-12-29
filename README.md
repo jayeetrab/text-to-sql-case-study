@@ -2,7 +2,9 @@
 
 Ask a database a question in plain English and get the answer back.
 
-> **This is a written case study, not source code.** I built this as an employee of Tata Consultancy Services for a client, so the code, data and client name stay private. The diagram is simplified.
+> **Tata Consultancy Services (TCS) project.** I worked on this as a TCS employee for a client.
+>
+> **Confidentiality:** the source code, data, client name and internal details belong to TCS and its client, so they are not shared here. This page is a high-level summary of the problem, my role and the results, with a simplified diagram.
 
 **Role:** AI/ML Engineer, Tata Consultancy Services  
 **Dates:** Between Jan 2024 and Sep 2025
